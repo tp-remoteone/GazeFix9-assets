@@ -108,8 +108,8 @@
     },
     "hi": {
       "url": "https://github.com/tp-remoteone/GazeFix9-assets/releases/download/prediction-db-glide-v3/hanal_hng_digital_braille_aes.db",
-      "bytes": 8347680,
-      "sha256": "f7bc414ae829f3d4a477e568ef1b6beaf1c6c93fa22a4dd9cf9fc49232340875",
+      "bytes": 9424928,
+      "sha256": "4ae5811c2ffa6b878bc2c986908aeda4a5d67541eb20b5c9438cda71bfa618f5",
       "target": "hanal_hng_digital_braille_aes.db",
       "file": "hanal_hng_digital_braille_aes.db"
     },

@@ -99,6 +99,20 @@
       "target": "hanal_ita_digital_braille_aes.db",
       "file": "hanal_ita_digital_braille_aes.db"
     },
+    "pl": {
+      "url": "https://github.com/tp-remoteone/GazeFix9-assets/releases/download/prediction-db-glide-v3/hanal_pol_digital_braille_aes.db",
+      "bytes": 25161760,
+      "sha256": "21ea3657f6e898bacb6b6ed603b2ad267c05aab2f0b4644b56cbce204e69e8dc",
+      "target": "hanal_pol_digital_braille_aes.db",
+      "file": "hanal_pol_digital_braille_aes.db"
+    },
+    "hi": {
+      "url": "https://github.com/tp-remoteone/GazeFix9-assets/releases/download/prediction-db-glide-v3/hanal_hng_digital_braille_aes.db",
+      "bytes": 8347680,
+      "sha256": "f7bc414ae829f3d4a477e568ef1b6beaf1c6c93fa22a4dd9cf9fc49232340875",
+      "target": "hanal_hng_digital_braille_aes.db",
+      "file": "hanal_hng_digital_braille_aes.db"
+    },
     "ru": {
       "url": "https://github.com/tp-remoteone/GazeFix9-assets/releases/download/prediction-db-glide-v3/hanal_rus_digital_braille_aes.db",
       "bytes": 33554464,

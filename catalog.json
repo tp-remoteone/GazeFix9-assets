@@ -121,9 +121,9 @@
       "file": "hanal_rus_digital_braille_aes.db"
     },
     "en_aeiouns": {
-      "url": "https://github.com/tp-remoteone/GazeFix9-assets/releases/download/prediction-db-v1/hanal_eng_dic_digital_braille_aes.db",
-      "bytes": 14086176,
-      "sha256": "d106a1bb3b634e3421942c9c47eebfc76f945698afe160faad5f818e26009db2",
+      "url": "https://github.com/tp-remoteone/GazeFix9-assets/releases/download/prediction-db-glide-v6/hanal_eng_dic_digital_braille_aes.db",
+      "bytes": 14094368,
+      "sha256": "62901d0dd449f1a11f964dff5b91e1e0e9b03926c452af286b34d07ef1ebc0e0",
       "target": "hanal_eng_dic_digital_braille_aes.db",
       "file": "hanal_eng_dic_digital_braille_aes.db"
     },
